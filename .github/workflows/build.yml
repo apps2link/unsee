@@ -35,7 +35,7 @@ jobs:
           sdkmanager "platforms;android-36" "build-tools;36.0.0"
 
       - name: Extract project
-        run: unzip -q unsee.zip
+        run: unzip -q -o unsee.zip -x ".github/workflows/*" 
 
       - name: Find project directory
         run: |
